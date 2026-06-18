@@ -1,0 +1,6 @@
+{
+  "name": "WoodCraft India",
+  "description": "Premium luxury marketplace for wooden furniture, doors, construction products, and handcrafted wood decor across India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
